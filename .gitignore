@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+logs/
+evaluation/results/
+evaluation/tester_logs_v2/
